@@ -1,3 +1,4 @@
+import { execFileSync } from "node:child_process";
 import * as Sentry from "@sentry/node";
 
 const repository = "https://github.com/deepanshu2711/to-be-deleted.git"
