@@ -1,7 +1,7 @@
 import * as Sentry from "@sentry/node";
 import express from "express";
 
-export const app = express();
+const app = express();
 
 // All your controllers should live here
 
@@ -14,3 +14,5 @@ app.get("/debug-sentry", function mainHandler(req, res) {
 });
 
 app.listen(3000);
+
+export default app
