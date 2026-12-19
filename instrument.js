@@ -1,7 +1,8 @@
-import { execFileSync } from "node:child_process";
-import * as Sentry from "@sentry/node";
+const { execFileSync } = require("node:child_process");
+const Sentry = require("@sentry/node");
 
-const repository = "https://github.com/deepanshu2711/to-be-deleted.git"
+const repository = "https://github.com/deepanshu2711/to-be-deleted.git";
+
 const baseSha = execFileSync(
   "git",
   ["rev-parse", "HEAD"],
@@ -17,3 +18,9 @@ Sentry.init({
     }
   }
 });
+
+module.exports = {
+  repository,
+  baseSha,
+  Sentry
+};
