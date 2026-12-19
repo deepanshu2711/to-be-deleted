@@ -4,7 +4,6 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    // "test": "node node_modules/jest/bin/jest.js",
     "test": "jest",
     "start":"node --import ./instrument.js index.js"
   },
