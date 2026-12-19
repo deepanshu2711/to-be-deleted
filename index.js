@@ -1,7 +1,7 @@
 import * as Sentry from "@sentry/node";
 import express from "express";
 
-const app = express();
+export const app = express();
 
 // All your controllers should live here
 
